@@ -28,3 +28,53 @@ nav a {
 nav a:hover, nav a.activo {
   text-decoration: underline;
 }
+main {
+  max-width: 1000px;
+  margin: 2rem auto;
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+h2, h3 {
+  color: #18b4b9;
+  margin-bottom: 0.5em;
+}
+section {
+  margin-bottom: 2rem;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 0.75rem;
+  text-align: left;
+}
+
+thead {
+  background-color: #e0f7fa;
+}
+caption {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  text-align: left;
+  color: #0a5c5f;
+}
+a {
+  color: #007c80;
+}
+a:hover {
+  text-decoration: underline;
+}
+.nota {
+  background-color: #e1fffc;
+  padding: 1rem;
+  border-left: 5px solid #18b4b9;
+  margin-top: 1.5rem;
+  border-radius: 4px;
+  color: #000000;
+}
