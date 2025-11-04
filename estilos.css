@@ -21,3 +21,10 @@ nav ul {
   gap: 1em;
   list-style: none;
 }
+nav a {
+  color: white;
+  text-decoration: none;
+}
+nav a:hover, nav a.activo {
+  text-decoration: underline;
+}

@@ -3,9 +3,138 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Contenido</title>
+     <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-    
+    <header>
+        <h1>Guía Técnica de Comandos Linux</h1>
+        <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="contenido.html" class="activo">Contenido</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="accesibilidad.html">Accesibilidad</a></li>
+      </ul>
+    </nav>
+    </header>
+     <main>
+    <article>
+      <h2>Comandos Básicos de Linux</h2>
+      <p>
+        Linux es un sistema operativo potente y flexible que se utiliza ampliamente en servidores, sistemas embebidos y entornos de desarrollo.  
+        A continuación se presentan algunos de los comandos más útiles para iniciarse en su uso desde la terminal.
+      </p>
+
+      <section>
+        <h3>1. Navegación por directorios</h3>
+        <table>
+          <caption>Comandos de gestión de directorios</caption>
+          <thead>
+            <tr>
+              <th>Comando</th>
+              <th>Descripción</th>
+              <th>Ejemplo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>pwd</code></td>
+              <td>Muestra la ruta del directorio actual</td>
+              <td><code>pwd</code></td>
+            </tr>
+            <tr>
+              <td><code>cd</code></td>
+              <td>Cambia al directorio especificado</td>
+              <td><code>cd /home/usuario</code></td>
+            </tr>
+            <tr>
+              <td><code>ls</code></td>
+              <td>Lista los archivos y carpetas del directorio actual</td>
+              <td><code>ls -l</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h3>2. Gestión de archivos</h3>
+        <table>
+          <caption>Comandos de manipulación de archivos</caption>
+          <thead>
+            <tr>
+              <th>Comando</th>
+              <th>Descripción</th>
+              <th>Ejemplo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>cp</code></td>
+              <td>Copia archivos o directorios</td>
+              <td><code>cp documento.txt copia.txt</code></td>
+            </tr>
+            <tr>
+              <td><code>mv</code></td>
+              <td>Mueve o renombra archivos o directorios</td>
+              <td><code>mv archivo.txt documentos/</code></td>
+            </tr>
+            <tr>
+              <td><code>rm</code></td>
+              <td>Elimina archivos o directorios</td>
+              <td><code>rm archivo.txt</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h3>3. Permisos y usuarios</h3>
+        <p>
+          Linux gestiona la seguridad mediante un sistema de permisos que controla quién puede leer, escribir o ejecutar un archivo.
+          Cada archivo pertenece a un usuario y a un grupo, y tiene tres tipos de permisos.
+        </p>
+
+        <ul>
+          <li><strong>r</strong> – Permiso de lectura.</li>
+          <li><strong>w</strong> – Permiso de escritura.</li>
+          <li><strong>x</strong> – Permiso de ejecución.</li>
+        </ul>
+
+        <p>
+          Para modificar los permisos se utiliza el comando <code>chmod</code>.  
+          Por ejemplo: <code>chmod 755 script.sh</code> asigna permisos de lectura y ejecución para todos, y de escritura solo al propietario.
+        </p>
+      </section>
+
+      <section>
+        <h3>4. Consejos prácticos</h3>
+        <aside>
+          <h4>Atajos útiles en la terminal</h4>
+          <ul>
+            <li><kbd>Ctrl + C</kbd>: Interrumpe un proceso en ejecución.</li>
+            <li><kbd>Ctrl + L</kbd>: Limpia la pantalla del terminal.</li>
+            <li><kbd>↑ / ↓</kbd>: Navega por el historial de comandos.</li>
+          </ul>
+        </aside>
+      </section>
+
+      <figure>
+        <img src="comandos.jpeg" alt="Ejemplo de Linux comandos básicos">
+        <figcaption>Ejemplo de uso de comandos en una terminal Linux.</figcaption>
+      </figure>
+
+      <p class="nota">
+        💡 Consejo: Puedes practicar todos estos comandos en un entorno simulado con
+        <a href="https://www.katacoda.com/courses/linux" target="_blank">Katacoda</a> o 
+        <a href="https://bellard.org/jslinux/" target="_blank">JSLinux</a>.
+      </p>
+    </article>
+  </main>
+
+     <footer>
+    <p>© 2025 Guía Linux | Desarrollado por Juan Sebastián Portas Ayala</p>
+  </footer>
 </body>
 </html>
